@@ -1,0 +1,4 @@
+# Without Her
+Native Android elapsed-time overlay. Upload the extracted project contents (including hidden .github directory) to a GitHub repository root. Open Actions > Build Android APK > Run workflow. Download Without_Her_APK from the successful run's Artifacts section, unzip it and install the APK. Debug signing is automatic; subsequent builds may require uninstalling the old APK if signing keys differ.
+
+Open the app, grant overlay permission, set the start date/time, and tap Save and start counter. Adjust vertical offset if needed. Samsung battery settings may need Unrestricted. Android may hide overlays on secure screens, full-screen apps or system UI. This is not a modification of the actual status bar. Boot restart is best effort. Source has not been compiled or device tested here. The project includes title, date/time, text size, colour, vertical offset and boot settings; additional font, alignment and background controls are not implemented.
